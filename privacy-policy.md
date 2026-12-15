@@ -2,7 +2,7 @@
 
 Last updated: 15 December 2026
 
-This policy explains what the Global Vision mobile app ("the app", "we", "us") collects about you, why, who it is shared with, and the choices you have. By using the app you agree to it. If you do not agree, please do not use the app.
+This policy explains what the Global Vision mobile app we collects about you, why, who it is shared with, and the choices you have. By using the app you agree to it. If you do not agree, please do not use the app.
 
 Global Vision is a trading education and community app. **It is not a broker and it does not hold your money.** If you connect a MetaTrader 5 (MT5) account, that account stays with your own broker.
 
@@ -61,7 +61,7 @@ You can report any message and block any member from inside the app. Our moderat
 ### How to delete your account
 
 1. **In the app (fastest):** open Global Vision, sign in, go to **Settings > Data & privacy > Delete my account**, download your data first if you want a copy, then type **DELETE** to confirm.
-2. **By email (if you cannot open the app):** send an email from the address registered on your account to [YOUR_EMAIL@example.com](mailto:YOUR_EMAIL@example.com?subject=Delete%20my%20Global%20Vision%20account) with the subject **Delete my Global Vision account** and your full name. We may reply to check that the request really comes from you.
+2. **By email (if you cannot open the app):** send an email from the address registered on your account to [hassamarain797@gmail.com](mailto:hassamarain797@gmail.com?subject=Delete%20my%20Global%20Vision%20account) with the subject **Delete my Global Vision account** and your full name. We may reply to check that the request really comes from you.
 
 What is deleted: your profile, community posts and comments, journal entries and screenshots, saved MT5 password, notification token and preferences. What may be kept: records we must keep by law, regulation or for safety, such as trading-activity records, audit logs and moderation records. Your account at your broker, and the money in it, are not affected.
 
