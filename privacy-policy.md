@@ -2,7 +2,7 @@
 
 Last updated: 15 December 2026
 
-This policy explains what the Global Vision mobile app we collects about you, why, who it is shared with, and the choices you have. By using the app you agree to it. If you do not agree, please do not use the app.
+This policy explains what the Global Vision mobile app ("the app", "we", "us") collects about you, why, who it is shared with, and the choices you have. By using the app you agree to it. If you do not agree, please do not use the app.
 
 Global Vision is a trading education and community app. **It is not a broker and it does not hold your money.** If you connect a MetaTrader 5 (MT5) account, that account stays with your own broker.
 
@@ -65,6 +65,20 @@ You can report any message and block any member from inside the app. Our moderat
 
 What is deleted: your profile, community posts and comments, journal entries and screenshots, saved MT5 password, notification token and preferences. What may be kept: records we must keep by law, regulation or for safety, such as trading-activity records, audit logs and moderation records. Your account at your broker, and the money in it, are not affected.
 
+### Delete some of your data
+
+You do not have to delete your account to remove some of your data. You can delete the following yourself, inside the app. Each one is removed as soon as you confirm. There is nothing to request and nothing to wait for:
+
+- **Journal notes:** Journal > Notes, then Delete.
+- **Journal screenshots:** Journal > Screenshots, then Delete.
+- **Imported trades:** Journal > Imports, then Remove. The trades and tags that came from that file are removed from your journal.
+- **Price alerts:** in Charts, remove the alert.
+- **Comments on lessons:** open the lesson and tap Delete on your own comment.
+- **Your saved MT5 password:** Journal > Settings > Disconnect. The password is wiped at once. Trades already in your journal stay.
+- **Notification token:** removed from our servers when you sign out of the app.
+
+If you want something else removed without closing your account, for example a message you posted or trades already in your journal, email us at [hassamarain797@gmail.com](mailto:hassamarain797@gmail.com?subject=Delete%20some%20of%20my%20Global%20Vision%20data) with the subject **Delete some of my Global Vision data** and tell us what to remove. We will remove it within **30 days**, except for records we must keep by law, regulation or for safety (see above).
+
 ## 6. Your choices and rights
 
 Depending on where you live, you may have the right to see the information we hold about you, correct it, receive a copy, object to or limit how we use it, withdraw your consent, and have it deleted. You can change your notification, marketing and analytics choices in the app at any time (Settings > Data & privacy). To use any other right, email us at the address below. You may also complain to your local data protection authority.
@@ -87,4 +101,4 @@ We may update this policy. When we make a material change we will update the dat
 
 ## 11. Contact us
 
-Questions or requests about your privacy: [hassamarain797@gmail.com]
+Questions or requests about your privacy: [hassamarain797@gmail.com](mailto:hassamarain797@gmail.com)
